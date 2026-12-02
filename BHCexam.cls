@@ -5,7 +5,7 @@
 % Description: An exam class orignally designed for mathematics teachers in China.
 %              Used by Mathcrowd.cn since 2016 as the default class to export exam papers from database.
 % License: LaTeX Project Public License (LPPL), version 1.3 or later.
-% Documentation: https://lab.mathcrowd.cn/bhcexam/docs
+% Documentation: https://lab.mathcrowd.cn/en/docs/bhcexam/get-started
 % Support: https://github.com/mathedu4all/bhcexam/issues
 
 

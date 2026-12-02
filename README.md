@@ -1,8 +1,10 @@
 # BHCexam
 
+**Since 2011** — a LaTeX document class for typesetting exams.
+
 [中文文档](./README-zh.md)
 
-[Official Site (Chinese)](https://lab.mathcrowd.cn/bhcexam) | [Documentation (Chinese）](https://lab.mathcrowd.cn/bhcexam/docs) | [Issues](https://github.com/mathedu4all/bhcexam/issues)
+[Product Page](https://lab.mathcrowd.cn/en/products/bhcexam) | [Documentation](https://lab.mathcrowd.cn/en/docs/bhcexam/get-started) | [Issues](https://github.com/mathedu4all/bhcexam/issues)
 
 [Try BHCexam.cls on Overleaf](https://www.overleaf.com/latex/templates/bhcexam/kctdsdcgzyzm)
 
@@ -18,7 +20,12 @@ The `BHCexam.cls` is a LaTeX document class designed for typesetting exams. It i
 - Ability to restart numbering in question groups.
 - Support for sub-questions and nested sub-questions in short-answer questions.
 
+To learn how to integrate BHCexam into a question bank for automated paper assembly, see [Integration with the Question Database](https://lab.mathcrowd.cn/en/docs/bhcexam/database).
+
 ## Version History
+
+The early 0.0–0.3 releases were published on [SourceForge](https://sourceforge.net/projects/bhcexam/files/).
+
 * **version 1.9** (2025.5)
     * fix new version TexLive not supporting fetching `#1` value in `DeclareOption`.
     * add vertical spacing in beginning of  `questions` environment.
@@ -51,11 +58,43 @@ The `BHCexam.cls` is a LaTeX document class designed for typesetting exams. It i
     * Introduced list-style question formatting.
 * **version 1.0** (May 2019)
     * Switched from using the `exam` class to the `article` class as the base class.
+* **version 0.3** (February 2014)
+    * Reorganized the `.dtx` documentation and the example files.
+    * First shipped with the generated class files (`BHCexam.cls` and `BHCexam.cfg`) and the compiled documentation/example papers, instead of the `.dtx` source only.
+    * Fixed the inverted `16kpaper` option, which previously turned 16k paper off instead of on.
+* **version 0.2** (July 2011)
+    * Added the `UTF8` option for compiling with `pdflatex`.
+    * Switched paper setup to the `geometry` package.
+    * Loaded the `ctex` class files with `\input` instead of `\RequirePackage`.
+    * Used English punctuation in the typeset paper.
+    * Margin lines can now be inserted manually, left or right, on designated pages.
+* **version 0.1** (July 2011)
+    * Added the `marginline` option and the `\printmlor` command to print a binding margin line, supported on the first page.
+* **version 0.0** (July 2011)
+    * Initial release, built on top of the `exam` class with `ctex` for Chinese support.
+    * Options for paper size (`16kpaper`), font size (`cs4size`/`c5size`), showing answers, indentation (`noindent`) and the score box (`printbox`).
+    * Heading commands for fill-in-the-blank, multiple-choice and short-answer sections (`\tiankong`, `\xuanze`, `\jianda`).
+    * Title, exam notices and a set of math/physics unit macros (`\maketitle`, `\notice`, `\mininotice`, `\degree`, `\ohm`, `\mol`, ...).
+    * Configuration through `BHCexam.cfg`.
 
 ## Contributors
 
 * Bao Hongchang - @mathedu4all, charles@mathcrowd.cn
 * CamuseCao - @CamuseCao, camusecao@gmail.com
+
+## 🔗 More from MathCrowd Labs
+
+[MMarked](https://lab.mathcrowd.cn/en/products/mmarked) defines a variant of the Markdown language designed specifically for writing mathematical content. It adds a rich set of mathematics-related syntax — theorem blocks, solution blocks — and integrates support for LaTeX math formulas, making it possible to write mathematical documents in an easy-to-read, easy-to-write plain-text format and convert them to HTML.
+
+🌐 [Product Page](https://lab.mathcrowd.cn/en/products/mmarked) · 💻 [GitHub](https://github.com/mathedu4all/mmarked)
+
+## 🏢 About MathCrowd Labs
+
+We are MathCrowd Labs, the R&D engine behind the next generation of STEM education. Born from a rare fusion of 7 years in frontline mathematics teaching and 10 years in full-stack engineering, we bridge the gap between pedagogy and technology. We believe in Content as Code—treating educational content with the rigor of software engineering to build the infrastructure for "Aha!" moments.
+
+🌐 MathCrowd Labs: [lab.mathcrowd.cn](https://lab.mathcrowd.cn)
+💬 Join Discord: [discord.gg/6VMUVA5Yq2](https://discord.gg/6VMUVA5Yq2)
+💬 Join QQ Group (China): 319701002
 
 ------
 

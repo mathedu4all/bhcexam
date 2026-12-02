@@ -1,8 +1,10 @@
 # BHCexam
 
+**始于 2011 年** —— 一个用于排版试卷的 LaTeX 文档类.
+
 [English](./README.md)
 
-[官方网站](https://lab.mathcrowd.cn/bhcexam) | [文档](https://lab.mathcrowd.cn/bhcexam/docs) | [提交建议/报告问题](https://github.com/mathedu4all/bhcexam/issues)
+[产品页](https://lab.mathcrowd.cn/zh/products/bhcexam) | [文档](https://lab.mathcrowd.cn/zh/docs/bhcexam/get-started) | [提交建议/报告问题](https://github.com/mathedu4all/bhcexam/issues)
 
 [在Overleaf上试用BHCexam.cls](https://www.overleaf.com/latex/templates/bhcexam/kctdsdcgzyzm)
 
@@ -27,7 +29,12 @@ BHCexam.cls 提供了一个用于排版试卷LaTeX文档类.
 
 - 支持简答题中的小问及小问的小问
 
+关于如何把 BHCexam 整合到题库组卷，请参见 [整合到题库](https://lab.mathcrowd.cn/zh/docs/bhcexam/database)。
+
 ## 版本历史
+
+0.0–0.3 版本最初发布于 [SourceForge](https://sourceforge.net/projects/bhcexam/files/)。
+
 * **version 1.9** (2025.5)
     * 修复新版本 TexLive 不能在 `DeclareOption` 中读取 `#1`的问题.
     * 为 `questions` 环境的起始位置增加垂直间距.
@@ -60,11 +67,43 @@ BHCexam.cls 提供了一个用于排版试卷LaTeX文档类.
   * 新增列表样式的试题.
 * **version 1.0** (2019.5)
   * 弃用 `exam` 而改用 `article` 为基宏包类.
+* **version 0.3** (2014.2)
+  * 重新整理 `.dtx` 文档与示例文件.
+  * 首次随包附带生成后的类文件（`BHCexam.cls` 与 `BHCexam.cfg`）以及编译好的文档与示例试卷，而不再是仅发布 `.dtx` 源码.
+  * 修复 `16kpaper` 选项的取反逻辑错误（此前该选项会关闭而不是开启 16 开纸张）.
+* **version 0.2** (2011.7)
+  * 增加 `UTF8` 选项以支持 `pdflatex` 编译.
+  * 改用 `geometry` 宏包实现纸张设置.
+  * 改用 `\input` 语句导入 `ctex` 类文件.
+  * 试卷中改用英文标点符号.
+  * 可在指定页手动插入左(右)装订线.
+* **version 0.1** (2011.7)
+  * 新增 `marginline` 选项与 `\printmlor` 命令以打印装订线，支持在首页插入.
+* **version 0.0** (2011.7)
+  * 首次发布，以 `exam` 文档类为底层，并使用 `ctex` 提供中文支持.
+  * 提供纸张大小（`16kpaper`）、字号（`cs4size`/`c5size`）、是否显示答案、是否缩进（`noindent`）以及评分框（`printbox`）等选项.
+  * 提供填空题、选择题、简答题的提示语命令（`\tiankong`、`\xuanze`、`\jianda`）.
+  * 提供标题、考试须知与精简考试须知（`\maketitle`、`\notice`、`\mininotice`），以及一组数学、物理单位符号宏（`\degree`、`\ohm`、`\mol` 等）.
+  * 通过 `BHCexam.cfg` 配置文件设置常用参数.
 
 ## 贡献者
 
 * Bao Hongchang - @mathedu4all,  charles@mathcrowd.cn
 * CamuseCao - @ CamuseCao, camusecao@gmail.com
+
+## 🔗 MathCrowd Labs 的其它项目
+
+[MMarked](https://lab.mathcrowd.cn/zh/products/mmarked) 定义了一种 Markdown 语言的变体，专门为数学内容写作所设计，增加了大量与数学相关的语法，如定理块、解答块，并整合了对 LaTeX 数学公式的支持。它实现了使用易读易写的纯文本格式编写数学文档并转换为 HTML。
+
+🌐 [产品页](https://lab.mathcrowd.cn/zh/products/mmarked) · 💻 [GitHub](https://github.com/mathedu4all/mmarked)
+
+## 🏢 关于 MathCrowd Labs
+
+我们是 MathCrowd Labs，下一代 STEM 教育的研发引擎。我们诞生于创始人 “7年一线数学教学 + 10年全栈工程开发” 的独特融合基因，致力于填补教育理念与技术实现之间的鸿沟。我们秉持 **内容即代码 (Content as Code)** 的工程哲学，为规模化生产“顿悟时刻 (Aha Moments)”构建底层基础设施。
+
+🌐 MathCrowd Labs: [lab.mathcrowd.cn](https://lab.mathcrowd.cn)
+💬 加入 Discord: [discord.gg/6VMUVA5Yq2](https://discord.gg/6VMUVA5Yq2)
+💬 加入用户 QQ 群: 319701002
 
 ------
 
