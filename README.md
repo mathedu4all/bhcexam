@@ -92,9 +92,9 @@ The early 0.0–0.3 releases were published on [SourceForge](https://sourceforge
 
 We are MathCrowd Labs, the R&D engine behind the next generation of STEM education. Born from a rare fusion of 7 years in frontline mathematics teaching and 10 years in full-stack engineering, we bridge the gap between pedagogy and technology. We believe in Content as Code—treating educational content with the rigor of software engineering to build the infrastructure for "Aha!" moments.
 
-🌐 MathCrowd Labs: [lab.mathcrowd.cn](https://lab.mathcrowd.cn)
-💬 Join Discord: [discord.gg/6VMUVA5Yq2](https://discord.gg/6VMUVA5Yq2)
-💬 Join QQ Group (China): 319701002
+🌐 MathCrowd Labs: [lab.mathcrowd.cn](https://lab.mathcrowd.cn)<br>
+💬 Join Discord: [discord.gg/6VMUVA5Yq2](https://discord.gg/6VMUVA5Yq2)<br>
+💬 Join QQ Group (China): [319701002](https://qm.qq.com/cgi-bin/qm/qr?k=zOlj3Tn_I1UcDKA5pZbggtDwDlPTisdz&jump_from=webapi&authKey=6EkZUoya1n9wd9+tVsRLJg2J7imdab2LFEiyfMcU4YOPtwzvLRABn3ADpskSGcnH)
 
 ------
 

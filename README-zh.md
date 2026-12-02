@@ -101,9 +101,9 @@ BHCexam.cls 提供了一个用于排版试卷LaTeX文档类.
 
 我们是 MathCrowd Labs，下一代 STEM 教育的研发引擎。我们诞生于创始人 “7年一线数学教学 + 10年全栈工程开发” 的独特融合基因，致力于填补教育理念与技术实现之间的鸿沟。我们秉持 **内容即代码 (Content as Code)** 的工程哲学，为规模化生产“顿悟时刻 (Aha Moments)”构建底层基础设施。
 
-🌐 MathCrowd Labs: [lab.mathcrowd.cn](https://lab.mathcrowd.cn)
-💬 加入 Discord: [discord.gg/6VMUVA5Yq2](https://discord.gg/6VMUVA5Yq2)
-💬 加入用户 QQ 群: 319701002
+🌐 MathCrowd Labs: [lab.mathcrowd.cn](https://lab.mathcrowd.cn)<br>
+💬 加入 Discord: [discord.gg/6VMUVA5Yq2](https://discord.gg/6VMUVA5Yq2)<br>
+💬 加入用户 QQ 群: [319701002](https://qm.qq.com/cgi-bin/qm/qr?k=zOlj3Tn_I1UcDKA5pZbggtDwDlPTisdz&jump_from=webapi&authKey=6EkZUoya1n9wd9+tVsRLJg2J7imdab2LFEiyfMcU4YOPtwzvLRABn3ADpskSGcnH)
 
 ------
 
