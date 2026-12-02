@@ -84,7 +84,7 @@ The early 0.0–0.3 releases were published on [SourceForge](https://sourceforge
 
 ## 🔗 More from MathCrowd Labs
 
-[MMarked](https://lab.mathcrowd.cn/en/products/mmarked) defines a variant of the Markdown language designed specifically for writing mathematical content. It adds a rich set of mathematics-related syntax — theorem blocks, solution blocks — and integrates support for LaTeX math formulas, making it possible to write mathematical documents in an easy-to-read, easy-to-write plain-text format and convert them to HTML.
+If you are editing math notes or lecture slides and chose LaTeX primarily for its support for mathematical equations, cross-references, and theorem blocks, you might want to check out [MMarked](https://lab.mathcrowd.cn/en/products/mmarked) — a Markdown variant designed specifically for writing mathematical content.
 
 🌐 [Product Page](https://lab.mathcrowd.cn/en/products/mmarked) · 💻 [GitHub](https://github.com/mathedu4all/mmarked)
 

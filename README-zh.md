@@ -93,7 +93,7 @@ BHCexam.cls 提供了一个用于排版试卷LaTeX文档类.
 
 ## 🔗 MathCrowd Labs 的其它项目
 
-[MMarked](https://lab.mathcrowd.cn/zh/products/mmarked) 定义了一种 Markdown 语言的变体，专门为数学内容写作所设计，增加了大量与数学相关的语法，如定理块、解答块，并整合了对 LaTeX 数学公式的支持。它实现了使用易读易写的纯文本格式编写数学文档并转换为 HTML。
+如果你正在编辑数学笔记、讲义, 而你选择LaTeX的初衷只是因为其对数学公式、交叉引用、定理块的支持, 那么不妨了解下 [MMarked](https://lab.mathcrowd.cn/zh/products/mmarked)——一个专为数学内容写作而设计的 Markdown 变体。
 
 🌐 [产品页](https://lab.mathcrowd.cn/zh/products/mmarked) · 💻 [GitHub](https://github.com/mathedu4all/mmarked)
 
