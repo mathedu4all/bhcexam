@@ -3,3 +3,4 @@ Makefile
 .vscode
 install.sh
 dist
+.mathcrowd
